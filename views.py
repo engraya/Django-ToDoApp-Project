@@ -3,6 +3,11 @@ from django.http import HttpResponse
 from .models import *
 from .forms import *
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 # Create your views here.
 
